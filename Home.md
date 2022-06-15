@@ -20,3 +20,5 @@ Requirement Group A requirement group is a collection of one or more individual 
 Requirement An atomic requirement which can be expressed as either an expected value or a range of accepted values. Requirements are based on the EBRD UNCITRAL Price-Quality Matrix for Open/Restricted Tender.
 
 Requirement Response A requirements response is an assertion that responds to a specific requirement.
+
+* [GitHub repository](https://github.com/EBRD-Open-Government-Lab-Kyiv/price_quality_matrix_for_evaluation_methodology)
